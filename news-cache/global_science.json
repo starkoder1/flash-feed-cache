@@ -1,8 +1,128 @@
 {
   "category": "global_science",
-  "last_updated": "2026-12-05T22:31:37.447Z",
-  "article_count": 40,
+  "last_updated": "2026-12-06T04:39:59.655Z",
+  "article_count": 46,
   "articles": [
+    {
+      "id": "50b943980f1bfc2c9ba71a821089acb6",
+      "title": "Can The Milky Way's Gravitational Tides Explain The Puzzling Hot Jupiters?",
+      "description": "Astronomers are still searching for an explanation for Hot Jupiters. They're giant planets on extremely close orbits to their stars. They should be destroyed by spiralling into their stars, yet they've been found orbiting really old stars. New research can explain many of them, and the Milky Way's gravitational tides are responsible.",
+      "url": "https://www.universetoday.com/articles/can-the-milky-ways-gravitational-tides-explain-the-puzzling-hot-jupiters",
+      "image_url": "https://www.universetoday.com/article_images/image_7543e-Hot-Jupiter_20261204_172123.jpg",
+      "source_icon": "https://i.newsdata.io/universetoday.png",
+      "source": "Universe Today",
+      "published_at": "2026-12-05 16:33:29",
+      "language": "english",
+      "category": "science"
+    },
+    {
+      "id": "37d7b5a35ddfab199674e200dce6076b",
+      "title": "Gaia unveils 2-billion-star map of our galaxy and beyond",
+      "description": "The European Space Agency's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission's 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of \"dormant\" black holes ever found lurking around other stars, and forms the most extensive survey of our galaxy and its surroundings.",
+      "url": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html",
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/gaia-unveils-two-billi.jpg",
+      "source_icon": "https://i.newsdata.io/phys.jpg",
+      "source": "Phys.org",
+      "published_at": "2026-12-05 16:30:01",
+      "language": "english",
+      "category": "science"
+    },
+    {
+      "id": "6a8adb2a740ae305a9bbec26532ba8d6",
+      "title": "Astronomers discover what may be the faintest supernova ever — and it's hiding a dead star's ghost",
+      "description": "One of the dimmest supernovas ever observed was too weak to destroy its star, new research finds. Astronomers think the blast must have left behind a ghost that they cannot yet see.",
+      "url": "https://www.livescience.com/space/astronomy/the-faintest-supernova-ever-discovered-may-be-hiding-a-dead-stars-ghost-new-study-suggests",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/2A4N5NDfLZe3X7ZLoMaoDE-1920-80.jpg",
+      "source_icon": "https://i.newsdata.io/livescience.png",
+      "source": "Livescience",
+      "published_at": "2026-12-05 16:30:00",
+      "language": "english",
+      "category": "environment"
+    },
+    {
+      "id": "c0d6ff3e807cb02afe55802924396c64",
+      "title": "Chinese brain implant eases severe depression in early trial, delivers 100% efficacy",
+      "description": "China's brain implant monitors neural activity and adjusts electrical stimulation to treat patients with treatment-resistant depression.",
+      "url": "https://interestingengineering.com/science/chinese-brain-implant-achieves-100-response",
+      "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Chip-implanted-in-human-brain.-Representative.jpg",
+      "source_icon": "https://i.newsdata.io/interestingengineering.png",
+      "source": "Interesting Engineering",
+      "published_at": "2026-12-05 16:01:21",
+      "language": "english",
+      "category": "health"
+    },
+    {
+      "id": "91f5dc9dfac3edca8f6a0112088e9108",
+      "title": "Portal fantasies make readers see the 'real world' in a different light",
+      "description": "One of the most anticipated movies of 2027 is \"The Magician's Nephew,\" the latest offering from filmmaker Greta Gerwig. The trailer is spectacular, promising a visually rich interpretation of C.S. Lewis' 1955 book: the story of two children's accidental journey from a London attic into an alternate universe.",
+      "url": "https://phys.org/news/2026-12-portal-fantasies-readers-real-world.html",
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/a-drawn-map-showing-a.jpg",
+      "source_icon": "https://i.newsdata.io/phys.jpg",
+      "source": "Phys.org",
+      "published_at": "2026-12-05 16:00:02",
+      "language": "english",
+      "category": "science"
+    },
+    {
+      "id": "803dc2bb05bfc8e22850da89d885c63e",
+      "title": "Health Advice from Influencers Is So, So Bad",
+      "description": "\"It's evident THEY WANT US TO FEAR WHAT HEALS.\" The post Health Advice from Influencers Is So, So Bad appeared first on Futurism.",
+      "url": "https://futurism.com/health-medicine/health-advice-influencers-bad",
+      "image_url": "https://futurism.com/wp-content/uploads/2026/12/health-advice-influencers-bad.jpg?quality=85&w=2048",
+      "source_icon": "https://i.newsdata.io/futurism.png",
+      "source": "Futurism",
+      "published_at": "2026-12-05 15:50:00",
+      "language": "english",
+      "category": "technology"
+    },
+    {
+      "id": "64bc66d88b9aff7590bd866ba9b76cb1",
+      "title": "All 12 Zodiac Signs Ranked by How Happy They’ll Be in 2027, According to an Astrologer",
+      "description": "As a Virgo who’s spent the past three years wondering what the heck I did to tick off the universe, I was looking forward to 2027. Imagine my delight when I learned that an astrologer ranked my zodiac sign dead last for happiness in the coming year. I’d like to dispute the findings, but her […] The post All 12 Zodiac Signs Ranked by How Happy They’ll Be in 2027, According to an Astrologer appeared first on VICE.",
+      "url": "https://www.vice.com/en/article/all-12-zodiac-signs-ranked-by-how-happy-theyll-be-in-2027-according-to-an-astrologer/",
+      "image_url": "https://www.vice.com/wp-content/uploads/sites/2/2026/07/5_LEO_VIRGO_DAILY_5_1920x1080.png",
+      "source_icon": "https://i.newsdata.io/vice.png",
+      "source": "Vice News",
+      "published_at": "2026-12-05 15:33:43",
+      "language": "english",
+      "category": "technology"
+    },
+    {
+      "id": "85876fd7ef662091928a1c68584d2e2e",
+      "title": "Southwest China's 'missing millennia' may be due to absence of evidence, not evidence of absence",
+      "description": "While civilizations along the Yellow and Yangtze rivers flourished during the mid-Holocene, areas in southwest (SW) China appear almost abandoned. No one is quite certain why so little archaeological evidence exists in SW China for this period, known as the \"missing millennia.\"",
+      "url": "https://phys.org/news/2026-12-southwest-china-millennia-due-absence.html",
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/southwest-chinas-missi.jpg",
+      "source_icon": "https://i.newsdata.io/phys.jpg",
+      "source": "Phys.org",
+      "published_at": "2026-12-05 15:20:01",
+      "language": "english",
+      "category": "science"
+    },
+    {
+      "id": "f1a9f29a456f5e0ee36856f75c426c9d",
+      "title": "Fall detection robot could help seniors living alone",
+      "description": "University at Buffalo students built Pebble, a fall detection robot that listens for falls and alerts caregivers, no smartwatch or pendant needed.",
+      "url": "https://www.foxnews.com/tech/fall-detection-robot-help-seniors-living-alone",
+      "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/1-Fall-detection-robot-could-help-seniors-living-alone.jpg?ve=1&tl=1",
+      "source_icon": "https://i.newsdata.io/foxnews.jpg",
+      "source": "Fox News",
+      "published_at": "2026-12-05 15:14:12",
+      "language": "english",
+      "category": "technology"
+    },
+    {
+      "id": "afcd77381ae5798eb15f8d0d688aedd0",
+      "title": "Nine Years On, What Is the Great Pyramid's Big Void?",
+      "description": "Egyptian and German researchers are using acoustic imaging on Khufu's pyramid to test a vast empty space that cosmic-ray particles first revealed in 2017. The measurements could show its size and shape, and nobody yet knows what purpose, if any, the space served.",
+      "url": "https://www.ancient-origins.net/news-history-archaeology/great-pyramid-big-void-nine-years-scanpyramids-sound-waves-00128508",
+      "image_url": "https://www.ancient-origins.net/sites/default/files/field/image/ao-bigvoid-great-pyramid-khufu-francis-frith-1858-featured.jpg",
+      "source_icon": "https://i.newsdata.io/ancient-origins.png",
+      "source": "Ancient Origins",
+      "published_at": "2026-12-05 15:12:56",
+      "language": "english",
+      "category": "science"
+    },
     {
       "id": "1f703f748cc26cade471467df62a165c",
       "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
@@ -434,54 +554,6 @@
       "published_at": "2026-12-04 05:50:43",
       "language": "english",
       "category": "science"
-    },
-    {
-      "id": "d0e85ba3f62113edeae4442bc2e8ee41",
-      "title": "New assessment reveals gaps in Brazil's local disaster planning and warning systems",
-      "description": "When floods, severe droughts or storms hit Brazil, a large part of the population is left unprotected: at least 30% of the country's municipalities have no contingency plan at all for these disasters. In addition, 37% do not have their own alert system for such events.",
-      "url": "https://phys.org/news/2026-12-reveals-gaps-brazil-local-disaster.html",
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/three-in-10-brazilian.jpg",
-      "source_icon": "https://i.newsdata.io/phys.jpg",
-      "source": "Phys.org",
-      "published_at": "2026-12-04 04:20:06",
-      "language": "english",
-      "category": "science"
-    },
-    {
-      "id": "a71f50e903250b03c9eff531993dd84c",
-      "title": "China’s four-legged robot takes on icy glacier terrain to support scientific research",
-      "description": "Designed to navigate complex environments, the PUDU D5 demonstrated its mobility across rocky, uneven and icy surfaces during the expedition.",
-      "url": "https://interestingengineering.com/ai-robotics/china-quadruped-robot-glacier-research-expedition",
-      "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/antimony-2.png",
-      "source_icon": "https://i.newsdata.io/interestingengineering.png",
-      "source": "Interesting Engineering",
-      "published_at": "2026-12-04 04:15:37",
-      "language": "english",
-      "category": "science"
-    },
-    {
-      "id": "d48ae8415d291fd1970fe1cfec44a4ff",
-      "title": "New battery process activates 90% of sulfur, boosting lithium-sulfur performance",
-      "description": "A new study introduces two simple processing techniques that improve the energy efficiency of lithium-sulfur batteries.",
-      "url": "https://interestingengineering.com/energy/lithium-sulfur-batteries-90-percent-sulfur-utilization",
-      "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Lithium-sulfur-battery-stanford.jpg",
-      "source_icon": "https://i.newsdata.io/interestingengineering.png",
-      "source": "Interesting Engineering",
-      "published_at": "2026-12-04 04:13:14",
-      "language": "english",
-      "category": "top"
-    },
-    {
-      "id": "5ad6b919ec74f3b4245e419c789cacc3",
-      "title": "Electrical pulses tackle lithium-metal battery problem, more than double cycle life",
-      "description": "Timed electrical pulses more than doubled lithium-metal battery lifespan in laboratory tests, a new study finds.",
-      "url": "https://interestingengineering.com/energy/electrical-pulses-extend-lithium-metal-battery-lifespan",
-      "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Lithium-battery-electric-pulses.jpg",
-      "source_icon": "https://i.newsdata.io/interestingengineering.png",
-      "source": "Interesting Engineering",
-      "published_at": "2026-12-04 03:41:33",
-      "language": "english",
-      "category": "top"
     }
   ]
 }
