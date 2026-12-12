@@ -1,84 +1,84 @@
 {
-  "last_updated": "2026-12-12T00:56:26.834Z",
+  "last_updated": "2026-12-12T19:04:11.434Z",
   "files": [
     {
       "name": "global_business.json",
-      "last_updated": "2026-12-12T00:56:26.822Z",
+      "last_updated": "2026-12-12T19:04:11.418Z",
       "article_count": 10
     },
     {
       "name": "global_crime.json",
-      "last_updated": "2026-12-12T00:56:26.826Z",
+      "last_updated": "2026-12-12T19:04:11.422Z",
       "article_count": 10
     },
     {
       "name": "global_entertainment.json",
-      "last_updated": "2026-12-12T00:56:26.824Z",
+      "last_updated": "2026-12-12T19:04:11.420Z",
       "article_count": 10
     },
     {
       "name": "global_environment.json",
-      "last_updated": "2026-12-12T00:56:26.825Z",
+      "last_updated": "2026-12-12T19:04:11.421Z",
       "article_count": 10
     },
     {
       "name": "global_health.json",
-      "last_updated": "2026-12-12T00:56:26.824Z",
+      "last_updated": "2026-12-12T19:04:11.420Z",
       "article_count": 10
     },
     {
       "name": "global_politics.json",
-      "last_updated": "2026-12-12T00:56:26.825Z",
+      "last_updated": "2026-12-12T19:04:11.421Z",
       "article_count": 10
     },
     {
       "name": "global_science.json",
-      "last_updated": "2026-12-12T00:56:26.823Z",
+      "last_updated": "2026-12-12T19:04:11.419Z",
       "article_count": 10
     },
     {
       "name": "global_sports.json",
-      "last_updated": "2026-12-12T00:56:26.823Z",
+      "last_updated": "2026-12-12T19:04:11.419Z",
       "article_count": 10
     },
     {
       "name": "global_technology.json",
-      "last_updated": "2026-12-12T00:56:26.822Z",
+      "last_updated": "2026-12-12T19:04:11.417Z",
       "article_count": 10
     },
     {
       "name": "global_world.json",
-      "last_updated": "2026-12-12T00:56:26.826Z",
+      "last_updated": "2026-12-12T19:04:11.422Z",
       "article_count": 10
     },
     {
       "name": "india_business.json",
-      "last_updated": "2026-12-12T00:56:26.828Z",
+      "last_updated": "2026-12-12T19:04:11.425Z",
       "article_count": 10
     },
     {
       "name": "india_entertainment.json",
-      "last_updated": "2026-12-12T00:56:26.829Z",
+      "last_updated": "2026-12-12T19:04:11.425Z",
       "article_count": 10
     },
     {
       "name": "india_politics.json",
-      "last_updated": "2026-12-12T00:56:26.827Z",
+      "last_updated": "2026-12-12T19:04:11.424Z",
       "article_count": 10
     },
     {
       "name": "india_sports.json",
-      "last_updated": "2026-12-12T00:56:26.828Z",
+      "last_updated": "2026-12-12T19:04:11.424Z",
       "article_count": 10
     },
     {
       "name": "india_technology.json",
-      "last_updated": "2026-12-12T00:56:26.829Z",
+      "last_updated": "2026-12-12T19:04:11.426Z",
       "article_count": 10
     },
     {
       "name": "india_top.json",
-      "last_updated": "2026-12-12T00:56:26.827Z",
+      "last_updated": "2026-12-12T19:04:11.423Z",
       "article_count": 10
     }
   ]
