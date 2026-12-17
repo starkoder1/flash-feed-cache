@@ -1,8 +1,128 @@
 {
   "category": "global_science",
-  "last_updated": "2026-12-16T20:31:35.282Z",
-  "article_count": 30,
+  "last_updated": "2026-12-17T03:46:24.710Z",
+  "article_count": 35,
   "articles": [
+    {
+      "id": "5881a7f1fb4aedf04221383d8a70b392",
+      "title": "What if sharing memory could make AI smarter?",
+      "description": "As memory becomes a bottleneck in AI, IBM researchers have developed architecture to reduce memory usage in looped transformers while improving performance.",
+      "url": "https://research.ibm.com/blog/what-if-sharing-memory-could-make-ai-smarter",
+      "image_url": "https://research-website-prod-cms-uploads.s3.us.cloud-object-storage.appdomain.cloud/blog_Art_Looped_Transformers_e2d52d705e.png",
+      "source_icon": "https://i.newsdata.io/ibm.png",
+      "source": "International Business Machines Corporation",
+      "published_at": "2026-12-16 15:45:00",
+      "language": "english",
+      "category": "science"
+    },
+    {
+      "id": "8dfbe30b9385fa9284ffa655d64bead7",
+      "title": "Scientists find out what stops people from getting a second date",
+      "description": null,
+      "url": "https://www.independent.co.uk/bulletin/lifestyle/dating-science-first-dates-relationship-b3103958.html",
+      "image_url": "https://static.independent.co.uk/2026/05/15/11/51/iStock-2198636220.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "source_icon": "https://i.newsdata.io/independentuk.png",
+      "source": "The Independent",
+      "published_at": "2026-12-16 15:43:26",
+      "language": "english",
+      "category": "science"
+    },
+    {
+      "id": "f2667eff24b681294132a303bb0a71cd",
+      "title": "Of 10 Dyson sphere candidates, two still show unexplained infrared signals",
+      "description": "In 1960, Freeman Dyson introduced the captivating concept of a structure that entirely encircles a star, harvesting much of the radiation it emits as usable energy. Now dubbed a \"Dyson sphere,\" such a megastructure could only be built by an advanced alien civilization—and could be detectable from the waste heat it releases as infrared light.",
+      "url": "https://phys.org/news/2026-12-dyson-sphere-candidates-unexplained-infrared.html",
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/survey-investigates-wh.jpg",
+      "source_icon": "https://i.newsdata.io/phys.jpg",
+      "source": "Phys.org",
+      "published_at": "2026-12-16 15:40:08",
+      "language": "english",
+      "category": "science"
+    },
+    {
+      "id": "0b4e0398e430f2b611c99db2096d34d7",
+      "title": "How crocodile tail scales could help monitor environmental stress",
+      "description": "Chemical pollution from agriculture and urban development is a concern in aquatic ecosystems on Mexico's Yucatán Peninsula. As a predator at the top of the food chain, Morelet's crocodile (Crocodylus moreletii) is an important indicator species. Although analyses of environmental samples can reveal the extent of pollution, they cannot tell us how it affects the crocodiles living there. An international research team from Japan, Mexico and the U.K. focused on the scutes (scale-like structures) on the tail, from which small tissue samples can be collected without killing the crocodiles. The study was published in Comparative Biochemistry and Physiology Part C: Toxicology & Pharmacology.",
+      "url": "https://phys.org/news/2026-12-crocodile-tail-scales-environmental-stress.html",
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/how-crocodile-tail-sca.jpg",
+      "source_icon": "https://i.newsdata.io/phys.jpg",
+      "source": "Phys.org",
+      "published_at": "2026-12-16 15:40:01",
+      "language": "english",
+      "category": "science"
+    },
+    {
+      "id": "6e504a4b9d78a98b3477197a319e7b71",
+      "title": "How did Jonathan the tortoise, the world's oldest living land animal, live to 194?",
+      "description": "Researchers have uncovered genetic variations and unusual DNA patterns that may be linked to the extraordinary longevity of the world's oldest living land animal.",
+      "url": "https://www.livescience.com/animals/turtles-tortoises/how-did-jonathan-the-tortoise-the-worlds-oldest-living-land-animal-live-to-194",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/nCxfyWwD7WxgNi5XEhHJZ4-1920-80.png",
+      "source_icon": "https://i.newsdata.io/livescience.png",
+      "source": "Livescience",
+      "published_at": "2026-12-16 15:30:00",
+      "language": "english",
+      "category": "science"
+    },
+    {
+      "id": "ccb5c811bed8d35e38c3f7c95025eeef",
+      "title": "Economic losses from natural disasters fall again in 2026: Swiss Re",
+      "description": "Economic losses from natural catastrophes worldwide fell again this year, reinsurance giant Swiss Re said Wednesday, warning, however, that it still expects more people to be exposed to such disasters over the long term. The estimated losses from storms, wildfires and drought reached $210 billion, compared with $228 billion in 2025, when losses also declined, the company said.",
+      "url": "https://phys.org/news/2026-12-economic-losses-natural-disasters-fall.html",
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/wildfires-scorched-wid.jpg",
+      "source_icon": "https://i.newsdata.io/phys.jpg",
+      "source": "Phys.org",
+      "published_at": "2026-12-16 15:26:50",
+      "language": "english",
+      "category": "science"
+    },
+    {
+      "id": "f67f59b8abcbf79a2cbbdec297a9d071",
+      "title": "Jensen Huang Admits That He Had Even More Affairs",
+      "description": "How does it keep getting worse? The post Jensen Huang Admits That He Had Even More Affairs appeared first on Futurism.",
+      "url": "https://futurism.com/future-society/jensen-huang-admits-even-more-affairs",
+      "image_url": "https://futurism.com/wp-content/uploads/2026/12/jensen-huang-admits-even-more-affairs.jpg?quality=85&w=2048",
+      "source_icon": "https://i.newsdata.io/futurism.png",
+      "source": "Futurism",
+      "published_at": "2026-12-16 15:20:46",
+      "language": "english",
+      "category": "technology"
+    },
+    {
+      "id": "541cd7f653b9290eadebe414c9b4306c",
+      "title": "Fossil jaws hint at anatomical patterns among East Asian hominins, but Denisovan traits remain elusive",
+      "description": "Reconstructing the evolution of humans is a key objective of paleoanthropological research. This typically entails both trying to determine where humans used to live and studying ancient fossils uncovered in sediment layers, archaeological sites or other geological deposits worldwide.",
+      "url": "https://phys.org/news/2026-12-fossil-jaws-hint-anatomical-patterns.html",
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/fossil-jaws-hint-at-tw.jpg",
+      "source_icon": "https://i.newsdata.io/phys.jpg",
+      "source": "Phys.org",
+      "published_at": "2026-12-16 15:20:05",
+      "language": "english",
+      "category": "science"
+    },
+    {
+      "id": "b71e173559a4d7b5ba851f0c21fad459",
+      "title": "Finding answers through the noise: Analyzing the 'hum' of data centers",
+      "description": "With the advent of artificial intelligence, the construction of data centers has become a growing concern for American communities. Data centers can cause noise pollution, often characterized by a low-frequency hum, because of the equipment necessary to cool their servers.",
+      "url": "https://phys.org/news/2026-12-noise-centers.html",
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/finding-answers-throug.jpg",
+      "source_icon": "https://i.newsdata.io/phys.jpg",
+      "source": "Phys.org",
+      "published_at": "2026-12-16 15:10:01",
+      "language": "english",
+      "category": "science"
+    },
+    {
+      "id": "794d9fa6e240bbf875ac9edfbcc8ad29",
+      "title": "Chinese humanoid robot braves -4°F cold and heavy rain to manage crowds and direct traffic",
+      "description": "DEEP Robotics’ DR02 humanoid robots brave extreme cold and help manage traffic, crowds, and tourists in China.",
+      "url": "https://interestingengineering.com/ai-robotics/chinese-humanoid-robot-braves-cold-heavy-rain",
+      "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/deep-robotics-dr02.jpg",
+      "source_icon": "https://i.newsdata.io/interestingengineering.png",
+      "source": "Interesting Engineering",
+      "published_at": "2026-12-16 15:06:24",
+      "language": "english",
+      "category": "science"
+    },
     {
       "id": "5be48edd2bdc8f34e62d488c942fa527",
       "title": "Advanced maths modelling raises conservation hopes for threatened capercaillie",
@@ -302,66 +422,6 @@
       "published_at": "2026-12-15 03:52:00",
       "language": "english",
       "category": "health"
-    },
-    {
-      "id": "994f9215d532f4379a9f82cc8b24b215",
-      "title": "Sunlight-powered process recovers gold and other metals from e-waste at 99.8% purity",
-      "description": "Researchers use liquid gallium and sunlight to recover gold, silver, platinum and palladium from discarded electronics.",
-      "url": "https://interestingengineering.com/energy/liquid-gallium-sunlight-precious-metal-recovery-e-waste",
-      "image_url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/sunlight-powered-precious-metals-recovery-electronic-waste.jpg",
-      "source_icon": "https://i.newsdata.io/interestingengineering.png",
-      "source": "Interesting Engineering",
-      "published_at": "2026-12-15 03:42:32",
-      "language": "english",
-      "category": "science"
-    },
-    {
-      "id": "85b8a1f6fea4f99944698c202cab9a71",
-      "title": "UH professor reexamines how we see poverty",
-      "description": "Professor S. Shankar releases new book, The Price of Living: The Stories We Tell About the Poor. The post UH professor reexamines how we see poverty first appeared on University of Hawaiʻi System News.",
-      "url": "https://www.hawaii.edu/news/2026/12/14/how-we-see-poverty/",
-      "image_url": "https://www.hawaii.edu/news/wp-content/uploads/2026/12/Manoa-price-of-living-book.jpg",
-      "source_icon": "https://i.newsdata.io/news_hawaii.png",
-      "source": "The University Of Hawaii System",
-      "published_at": "2026-12-15 02:29:12",
-      "language": "english",
-      "category": "science"
-    },
-    {
-      "id": "ecc7821990b011f18db6942d4df8a810",
-      "title": "‘It Really Matters’: Dario Amodei Ties Father’s Death to Anthropic’s Push for AI-Driven Medical Breakthroughs",
-      "description": null,
-      "url": "https://www.benzinga.com/markets/tech/26/12/64148294/dario-amodei-ai-anthropic-medical",
-      "image_url": "https://cdn.benzinga.com/files/images/story/2026/12/15/Anthropic-Logo-Appears-On-A-Mobile-Phone.jpg?crop=600:400,smart&optimize=medium",
-      "source_icon": "https://i.newsdata.io/benzinga.png",
-      "source": "Benzinga",
-      "published_at": "2026-12-15 02:17:25",
-      "language": "english",
-      "category": "health"
-    },
-    {
-      "id": "5c625655ad75139868304c5cea9d1ea0",
-      "title": "Brain-computer interfaces",
-      "description": null,
-      "url": "https://www.ucdavis.edu/blog/health/brain-computer-interfaces",
-      "image_url": "https://www.ucdavis.edu/sites/default/files/styles/sf_landscape_16x9/public/media/images/Casey-Harrell-and-family-at-home-smooth-bright.png?h=fa19c4ba&itok=_PsKM6SS",
-      "source_icon": "https://i.newsdata.io/ucdavis_edu.png",
-      "source": "University Of California, Davis",
-      "published_at": "2026-12-15 01:54:15",
-      "language": "english",
-      "category": "science"
-    },
-    {
-      "id": "1401e1c43fa968f6f5d48e7e2c977f0b",
-      "title": "Chinese probe collects sample from rocky asteroid—so what's next?",
-      "description": "China has become the third nation to collect samples from an asteroid, thanks to the Tianwen-2 spacecraft's rendezvous with a space rock called Kamoʻoalewa—but there's much, much more to come.",
-      "url": "https://phys.org/news/2026-12-chinese-probe-sample-rocky-asteroid.html",
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/chinese-probe-collects.jpg",
-      "source_icon": "https://i.newsdata.io/phys.jpg",
-      "source": "Phys.org",
-      "published_at": "2026-12-15 01:40:03",
-      "language": "english",
-      "category": "science"
     }
   ]
 }
