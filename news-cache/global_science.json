@@ -1,8 +1,68 @@
 {
   "category": "global_science",
-  "last_updated": "2026-12-25T11:13:08.361Z",
+  "last_updated": "2026-12-25T18:01:06.703Z",
   "article_count": 50,
   "articles": [
+    {
+      "id": "361e7cb41a3282bc321a3e6c82d99eff",
+      "title": "ENA at $0.13: Price Movement and Turnover in Focus in CMC Data",
+      "description": "ENA: observed price, daily move and turnover in historical context, with market-data limits stated clearly and no unsupported explanation for the move.",
+      "url": "https://coinmarketcap.com/top-stories/6b2dd5dc132d002d808ee583/",
+      "image_url": "https://s3.coinmarketcap.com/static/img/top-stories/f217e1dc438f84d02c118e9da87fec5a659952ce966da85f92f2a3d5eb0514f3.png",
+      "source_icon": "https://i.newsdata.io/coinmarketcap.png",
+      "source": "Coin Market Cap",
+      "published_at": "2026-12-25 02:33:00",
+      "language": "english",
+      "category": "top"
+    },
+    {
+      "id": "35ee00883ee5a4a0561148b848450d4a",
+      "title": "Today In History 1225",
+      "description": null,
+      "url": "https://ca.news.yahoo.com/today-history-1225-010258634.html",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/727c9bf2ce0dae2b1a5ec060820191ab11359365d3666f94692b5d8c29f7f1ab/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvideo.canadianpress.com%2F99a1231a88e7db86870029eb30927baa.jpg",
+      "source_icon": "https://i.newsdata.io/yahoo.png",
+      "source": "Yahoo! News",
+      "published_at": "2026-12-25 01:02:58",
+      "language": "english",
+      "category": "science"
+    },
+    {
+      "id": "53e634525988acd28a711d3b7cbdbb61",
+      "title": "IMF call to lower income tax threshold questioned",
+      "description": "Proposal could exacerbate issue of declining purchasing power, think tank warns.",
+      "url": "https://www.dawn.com/news/2053619/imf-call-to-lower-income-tax-threshold-questioned",
+      "image_url": "https://i.dawn.com/large/2026/12/120639293a21752.webp",
+      "source_icon": "https://i.newsdata.io/dawn.png",
+      "source": "Dawn",
+      "published_at": "2026-12-24 23:57:00",
+      "language": "english",
+      "category": "top"
+    },
+    {
+      "id": "639dbc3a27ed97d1376f9bcb805a9912",
+      "title": "NASA releases holiday image of celestial 'Christmas tree'",
+      "description": "NASA on Thursday published an image from the constellation of Monoceros appearing to show a cosmic \"Christmas tree\" including celestial \"ornaments.\"",
+      "url": "https://www.upi.com/Top_News/US/2026/12/24/NASA-releases-holiday-image-celestial-christmas-tree/4141798153135/",
+      "image_url": "https://cdnph.upi.com/ph/st/th/4141798153135/2026/i/17981531481951/v1.5/NASA-releases-holiday-image-of-celestial-Christmas-tree.jpg",
+      "source_icon": "https://i.newsdata.io/upi.jpg",
+      "source": "Upi",
+      "published_at": "2026-12-24 23:36:03",
+      "language": "english",
+      "category": "technology"
+    },
+    {
+      "id": "43a7c48996c687beda1c0c8bde124f14",
+      "title": "DR Congo floods kill at least 115 in Kinshasa",
+      "description": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22d/live/ad377900-ffea-11f1-83aa-1be806eb3ef7.png",
+      "source_icon": "https://i.newsdata.io/bbc.jpg",
+      "source": "The Bbc",
+      "published_at": "2026-12-24 23:14:26",
+      "language": "english",
+      "category": "science"
+    },
     {
       "id": "9d67c767fbcd60d8cc89f01ec67ca584",
       "title": "Christmas Tree Scent May Fade Within Days, but Researchers Are Looking for Ways to Keep Trees Fragrant Longer",
@@ -540,66 +600,6 @@
       "source_icon": "https://i.newsdata.io/universetoday.png",
       "source": "Universe Today",
       "published_at": "2026-12-23 22:22:50",
-      "language": "english",
-      "category": "science"
-    },
-    {
-      "id": "56de1cad42f315d8939bf78c90aaf6c0",
-      "title": "Satellite images illustrate Arctic river patterns amid melting sea ice",
-      "description": "When climate scientists forecast the future in the fast-warming Arctic, they often gauge sea ice. Its melting is understood to raise ocean temperatures and contribute to hotter global weather and longer-range Arctic thawing, but changes in the natural landscape around that ice remain largely unknown, according to a research team from the Penn State College of Earth and Mineral Sciences that investigated Arctic rivers.",
-      "url": "https://phys.org/news/2026-12-satellite-images-arctic-river-patterns.html",
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/satellite-images-illus-2.jpg",
-      "source_icon": "https://i.newsdata.io/phys.jpg",
-      "source": "Phys.org",
-      "published_at": "2026-12-23 22:20:01",
-      "language": "english",
-      "category": "science"
-    },
-    {
-      "id": "c84c23a767f85669ebbacd40f908dc96",
-      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-      "description": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f175/live/d9634b90-ff17-11f1-aebd-79a7a320d3e1.jpg",
-      "source_icon": "https://i.newsdata.io/bbc.jpg",
-      "source": "The Bbc",
-      "published_at": "2026-12-23 22:16:20",
-      "language": "english",
-      "category": "science"
-    },
-    {
-      "id": "3378340d842c2adc304e8e18d35b19d4",
-      "title": "A Different Strain of Mpox Is Spreading in at Least 31 States, Prompting a CDC Health Advisory",
-      "description": "Learn how clade Ib mpox is spreading within the United States, what’s known about its severity, and who should consider vaccination.",
-      "url": "https://www.discovermagazine.com/a-different-strain-of-mpox-is-spreading-in-at-least-31-states-prompting-a-cdc-health-advisory-50181",
-      "image_url": "https://cdn.discovermagazine.com/assets/image/61347/monkeypox-virus-orthopoxvirus-t.jpg",
-      "source_icon": "https://i.newsdata.io/discovermagazine.png",
-      "source": "Discover Magazine",
-      "published_at": "2026-12-23 22:13:00",
-      "language": "english",
-      "category": "science"
-    },
-    {
-      "id": "6602dda475dec14de4c7da1d72cab00e",
-      "title": "Ice Age remains reveal life at La Garma, from butchering animals to keeping house",
-      "description": "Over 10,000 years ago, an entrance to the La Garma cave in Cantabria, Spain, collapsed, permanently sealing away the lives and stories of people who may have lived there. Fast-forward to recent times: Animal remains found in the unusually well-preserved dwelling area inside the cave are helping scientists understand how Ice Age hunter-gatherers organized their daily home life and diet in a cave dwelling roughly 17,000 years ago.",
-      "url": "https://phys.org/news/2026-12-ice-age-reveal-life-la.html",
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/ice-age-remains-reveal.jpg",
-      "source_icon": "https://i.newsdata.io/phys.jpg",
-      "source": "Phys.org",
-      "published_at": "2026-12-23 22:00:01",
-      "language": "english",
-      "category": "science"
-    },
-    {
-      "id": "4f8fbf8cbdc6a0ccd14d49f578968c6e",
-      "title": "Warning over the Christmas gift wanted by millions as investigation uncovers sinister 'spying' secret exposing your private life... and switching it off won't be enough",
-      "description": "An investigation has uncovered 'concerning' secrets behind a popular Christmas gift, revealing how information about families is gathered in the privacy of their home.",
-      "url": "https://www.dailymail.com/sciencetech/article-16363787/warning-christmas-gift-exposes-private-life.html",
-      "image_url": "https://i.dailymail.com/1s/2026/12/16/20/113043007-0-image-a-9_1797453333347.jpg",
-      "source_icon": "https://i.newsdata.io/dailymailuk.png",
-      "source": "Mail Online",
-      "published_at": "2026-12-23 21:56:24",
       "language": "english",
       "category": "science"
     }
