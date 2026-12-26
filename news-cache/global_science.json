@@ -1,8 +1,68 @@
 {
   "category": "global_science",
-  "last_updated": "2026-12-26T10:42:28.041Z",
+  "last_updated": "2026-12-26T17:03:41.163Z",
   "article_count": 50,
   "articles": [
+    {
+      "id": "49afea06003ba6c362a3425f9d610b47",
+      "title": "Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968?",
+      "description": "An Anthropic researcher says Opus 5.6 helped him locate what appear to be images of a Chinese nuclear test from space.",
+      "url": "https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729",
+      "image_url": "https://gizmodo.com/app/uploads/2026/12/Anthropic-China-Nuclear-Test-1968-Photo-1280x853.jpg",
+      "source_icon": "https://i.newsdata.io/gizmodotech.png",
+      "source": "Gizmodo",
+      "published_at": "2026-12-26 03:29:07",
+      "language": "english",
+      "category": "top"
+    },
+    {
+      "id": "44a715eff9aaf765324a53b7e1cc0b01",
+      "title": "Princeton PhD turned down for 2,300 jobs finally lands role at famous Alcor cryogenics lab",
+      "description": "Jack Weis, 31, was living in his parents' basement in Salt Lake City despite having gotten a doctorate in chemical engineering and having some research cited by the prestigious Nobel committee.",
+      "url": "https://www.dailymail.com/news/article-16394255/Princeton-PhD-finally-lands-role.html",
+      "image_url": "https://i.dailymail.com/1s/2026/12/26/02/113283663-0-image-a-2_1798251660536.jpg",
+      "source_icon": "https://i.newsdata.io/dailymailuk.png",
+      "source": "Mail Online",
+      "published_at": "2026-12-26 02:21:45",
+      "language": "english",
+      "category": "top"
+    },
+    {
+      "id": "87ab63a13c032ddc4d182fb6ea3ed1c8",
+      "title": "Sound may someday be an aspect of ice skating judging",
+      "description": "Figure skating is known for its grace, athleticism, and — evidently — its acoustics. New work suggests the sounds of the sport might one day help inform how it's judged.",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6087921/sound-may-someday-be-an-aspect-of-ice-skating-judging",
+      "image_url": "https://media.npr.org/include/images/facebook-default-wide.jpg",
+      "source_icon": "https://i.newsdata.io/npr.png",
+      "source": "Npr",
+      "published_at": "2026-12-26 00:18:26",
+      "language": "english",
+      "category": "science"
+    },
+    {
+      "id": "8e1a6a22d70df522ef95f1349128532c",
+      "title": "The medieval 'magic bowls' designed to fend off demons: Rare 1,000-year-old artefacts inscribed with spells to ward off evil unearthed in Israel",
+      "description": "Ancient 'magic bowls' believed to have been used to ward off demons, disease and bad luck have been unearthed in Israel.",
+      "url": "https://www.dailymail.com/sciencetech/article-16360203/medieval-magic-bowls-fend-demons.html",
+      "image_url": "https://i.dailymail.com/1s/2026/12/14/15/113079355-0-image-a-4_1797262430957.jpg",
+      "source_icon": "https://i.newsdata.io/dailymailuk.png",
+      "source": "Mail Online",
+      "published_at": "2026-12-26 00:01:55",
+      "language": "english",
+      "category": "science"
+    },
+    {
+      "id": "e9c494466ac5320117a8a722803799f3",
+      "title": "The Papers: 'The King and AI' and 'Cancer waiting time target missed'",
+      "description": "Many of the papers on Boxing Day lead with the King's Christmas message and his warning over rapid advancements in technology.",
+      "url": "https://www.bbc.co.uk/news/articles/cqe88n01xpn5o",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00cf/live/776f9310-00b8-11f2-83aa-1be806eb3ef7.jpg",
+      "source_icon": "https://i.newsdata.io/bbc.jpg",
+      "source": "The Bbc",
+      "published_at": "2026-12-25 23:50:51",
+      "language": "english",
+      "category": "top"
+    },
     {
       "id": "14286937ad9a214dada4770513c65efe",
       "title": "Burrowing carnivorous worms exist right here on Earth",
@@ -540,66 +600,6 @@
       "source_icon": "https://i.newsdata.io/notebookcheck.png",
       "source": "Notebookcheck",
       "published_at": "2026-12-24 19:12:00",
-      "language": "english",
-      "category": "top"
-    },
-    {
-      "id": "89e54a77aaefc78fbf7a6da00ef273a1",
-      "title": "Earth Microbes Survive Nine Months in Space on Ancient Martian Rock",
-      "description": "Scientists exposed Earth microbes grown on Martian rock to space conditions, finding clues that could help detect life on Mars.",
-      "url": "https://www.newsweek.com/earth-microbes-survive-nine-months-in-space-on-ancient-martian-rock-12868861",
-      "image_url": "https://assets.newsweek.com/wp-content/uploads/2026/12/Copy-of-3-2-image-2026-12-24T144352-456.png?w=1600&h=900&q=88",
-      "source_icon": "https://i.newsdata.io/newsweek.png",
-      "source": "Newsweek",
-      "published_at": "2026-12-24 15:40:31",
-      "language": "english",
-      "category": "top"
-    },
-    {
-      "id": "8cf7d146276a377eb44e77a841a85bf2",
-      "title": "Researchers calculate how flying-focus laser pulses can increase gamma-ray yield",
-      "description": "Researchers have developed a mathematical model to assess the effectiveness of flying-focus laser pulses in Compton radiation sources. The new model will help create compact, high-power X-ray and gamma-ray sources for medicine, nondestructive materials testing and fundamental research—for example, in designing megascience-class facilities, where it is necessary to calculate in advance how to achieve the required beam brightness while accounting for unavoidable laser alignment errors.",
-      "url": "https://phys.org/news/2026-12-flying-focus-laser-pulses-gamma.html",
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/skoltech-researchers-c.jpg",
-      "source_icon": "https://i.newsdata.io/phys.jpg",
-      "source": "Phys.org",
-      "published_at": "2026-12-24 15:40:06",
-      "language": "english",
-      "category": "science"
-    },
-    {
-      "id": "d0125837f1dbeb68c759067c5d35a0a0",
-      "title": "Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests",
-      "description": "A recent Physical Review Letters study proposes a class of models in which dark matter annihilates into particles carrying baryon number, offering a potential explanation for unusual antimatter nuclei tentatively detected by the AMS-02 experiment.",
-      "url": "https://phys.org/news/2026-12-baryon-piece-cosmic-antihelium-puzzle.html",
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/baryon-number-may-be-t.jpg",
-      "source_icon": "https://i.newsdata.io/phys.jpg",
-      "source": "Phys.org",
-      "published_at": "2026-12-24 15:40:01",
-      "language": "english",
-      "category": "science"
-    },
-    {
-      "id": "78815e22f24dad951a712ffe1bc694b7",
-      "title": "How Thermo Fisher Stacks Up Against Danaher And Agilent Technologies",
-      "description": null,
-      "url": "https://www.benzinga.com/news/26/12/64432066/how-thermo-fisher-stacks-up-against-danaher-and-agilent-technologies",
-      "image_url": "https://cdn.benzinga.com/files/images/story/2026/12/24/Stock-Market-Trading-Chart-And-Analyzing.jpg?crop=600:400,smart&optimize=medium",
-      "source_icon": "https://i.newsdata.io/benzinga.png",
-      "source": "Benzinga",
-      "published_at": "2026-12-24 15:30:35",
-      "language": "english",
-      "category": "top"
-    },
-    {
-      "id": "b7b2a0a4a3493547aa115607b427443b",
-      "title": "FG launches NAPiD to fight predatory publishing and lift Nigerian research globally",
-      "description": "Nigeria's Federal Government launched NAPiD, indexing 516,306 student theses and projects to fight predatory publishing and raise research visibility.",
-      "url": "https://www.legit.ng/education/1748545-fg-launches-database-transform-academic-publishing-nigerian-universities/",
-      "image_url": "https://cdn.legit.ng/images/1200x675/9a40fa9eac503fd2.jpeg?v=1",
-      "source_icon": "https://i.newsdata.io/legit.png",
-      "source": "Legit Nigeria",
-      "published_at": "2026-12-24 15:29:10",
       "language": "english",
       "category": "top"
     }
