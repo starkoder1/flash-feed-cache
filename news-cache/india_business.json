@@ -1,8 +1,128 @@
 {
   "category": "india_business",
-  "last_updated": "2026-12-30T23:32:57.850Z",
-  "article_count": 41,
+  "last_updated": "2026-12-31T00:43:47.004Z",
+  "article_count": 50,
   "articles": [
+    {
+      "id": "2a16a919b5355263c22cd2e621dfe111",
+      "title": "PIL challenges T.N. government’s move to establish bars within 100 metres of Tasmac liquor shops",
+      "description": "Madras High Court considers PIL challenging Tamil Nadu’s rule allowing private bars within 100 metres of Tasmac shops; notices issued to govt and Tasmac.",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/pil-challenges-tn-governments-move-to-establish-bars-within-100-metres-of-tasmac-liquor-shops/article71872597.ece",
+      "image_url": "https://th-i.thgim.com/public/incoming/wogvic/article71872770.ece/alternates/FREE_1200/IMG_19dcadyr_tbrm_tngr_T_2_1_8UG8VD6H.jpg",
+      "source_icon": "https://i.newsdata.io/thehindu.png",
+      "source": "The Hindu",
+      "published_at": "2026-12-30 12:38:38",
+      "language": "english",
+      "category": "top"
+    },
+    {
+      "id": "13e52a966044ff878b4d28ab7ae1a7d0",
+      "title": "Ten Businesses, One Vision: Vedanta Gears Up For Next Phase Of Growth Across Critical Minerals, Metals, Energy And Tech",
+      "description": "New Delhi: Vedanta Group, one of the world's leading diversified natural resources, energy and technology conglomerates, is embarking on an ambitious",
+      "url": "https://ommcomnews.com/odisha-news/ten-businesses-one-vision-vedanta-gears-up-for-next-phase-of-growth-across-critical-minerals-metals-energy-and-tech/",
+      "image_url": "https://ommcomnews.com/wp-content/uploads/2026/12/New-Project-2026-12-30T175754.138.jpg",
+      "source_icon": "https://i.newsdata.io/ommcomnews.png",
+      "source": "Odisha News, Odisha Breaking News, Odisha Latest N",
+      "published_at": "2026-12-30 12:38:27",
+      "language": "english",
+      "category": "top"
+    },
+    {
+      "id": "1dfe718ab98e8521fc858b2777521726",
+      "title": "Strong Buffers, Real Threats: Why the RBI Is Watching AI and Banks",
+      "description": "Macro stress tests in the RBI's Financial Stability Report confirm Indian banks can absorb adverse shocks, keeping capital ratios well above regulatory minimums. Sound macroeconomic fundamentals and sustained profitability underpin the sector.",
+      "url": "https://newsable.asianetnews.com/business/rbi-financial-stability-report-banks-pass-stress-tests-amid-ai-risks-articleshow-earqibi",
+      "image_url": "https://static.asianetnews.com/images/w-1280,h-720,format-jpg,imgid-01mb3f1nprgfpb7avwzfgkg27t,imgname-rbi-financial-stability-report-banks-pass-stress-tests-amid-ai-risks-image---2026-12-30t180222.351-1798634002136.png",
+      "source_icon": "https://i.newsdata.io/newsable_asianetnews.jpg",
+      "source": "Asianet Newsable",
+      "published_at": "2026-12-30 12:36:53",
+      "language": "english",
+      "category": "top"
+    },
+    {
+      "id": "cbcf2011d48cae974c414cb6daf9975c",
+      "title": "Home insurance demand jumps 43% in 2026, tenants lead with 128% growth",
+      "description": "Policybazaar data shows renters are increasingly buying cover, while monsoon months trigger a sharp rise in demand",
+      "url": "https://www.business-standard.com/finance/personal-finance/home-insurance-demand-jumps-43-in-2026-tenants-lead-with-128-growth-126123000946_1.html",
+      "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261230/full-126123000946.jpg",
+      "source_icon": "https://i.newsdata.io/business-standard.png",
+      "source": "Business Standard",
+      "published_at": "2026-12-30 12:36:05",
+      "language": "english",
+      "category": "business"
+    },
+    {
+      "id": "3b4da1f5c3bd9ada28bc40901fa9ef46",
+      "title": "₹9,000 crore Rythu Bharosa assistance for 71 lakh Telangana farmers on February 8: CM Revanth",
+      "description": "Telangana to disburse ₹9,000 crore Rythu Bharosa to 71 lakh farmers on February 8, 2027, per CM Revanth Reddy.",
+      "url": "https://www.thehindu.com/news/national/telangana/9000-crore-rythu-bharosa-assistance-for-71-lakh-telangana-farmers-on-february-8-cm-revanth/article71872692.ece",
+      "image_url": "https://th-i.thgim.com/public/incoming/509nml/article71872775.ece/alternates/FREE_1200/14HyNearby1_G04GL6GUBVNQ.3.jpg.jpg",
+      "source_icon": "https://i.newsdata.io/thehindu.png",
+      "source": "The Hindu",
+      "published_at": "2026-12-30 12:35:29",
+      "language": "english",
+      "category": "top"
+    },
+    {
+      "id": "bc460aab13578e2bfe4b6617357062c7",
+      "title": "New crypto reporting rules: Platforms must get permanent Income Tax ID; no new tax for investors, say experts",
+      "description": "The notification puts into effect the crypto-asset reporting framework detailed in the CBDT's July guidance, officially moving the compliance regie into its implementation phase. The framework aligns with the OECD-developed Crypto-Asset Reporting Framework (CARF), designed to boost tax transparency and enable the cross-border exchange of crypto transaction data between tax authorities.",
+      "url": "https://www.moneycontrol.com/news/cryptocurrency/new-crypto-reporting-rules-platforms-must-get-permanent-income-tax-id-no-new-tax-for-investors-say-experts-14113974.html",
+      "image_url": "https://images.moneycontrol.com/static-mcnews/2026/02/20260131191636_Budget-Crypto.jpg",
+      "source_icon": "https://i.newsdata.io/moneycontrol.png",
+      "source": "Moneycontrol",
+      "published_at": "2026-12-30 12:35:12",
+      "language": "english",
+      "category": "top"
+    },
+    {
+      "id": "0e4e105431478159d6059c009713cdbe",
+      "title": "Oracle CFO Hilary Maxson told investors the company won't raise more money for AI data centres till 2030; now it is borrowing $15.7 billion from Broadcom to buy OpenAI chips, and if it fails to repay, Broadcom will...",
+      "description": "Oracle is set to borrow up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeño AI chips, according to a report. The loan comes to light weeks after Oracle CFO Hilary Maxson told investors that the company's AI data centre buildout was fully funded through fiscal 2030. Oracle could lease the chips to OpenAI, but if it fails to repay the loan, Broadcom can claim the hardware.",
+      "url": "https://timesofindia.indiatimes.com/technology/technology-news/oracle-cfo-hilary-maxson-told-investors-the-company-wont-raise-more-money-for-ai-data-centres-till-2030-now-it-is-borrowing-15-7-billion-from-broadcom-to-buy-openai-chips-and-if-it-fails-to-repay-broadcom-will-/articleshow/137170923.cms",
+      "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137171026/137171026.jpg",
+      "source_icon": "https://i.newsdata.io/toi.png",
+      "source": "The Times Of India",
+      "published_at": "2026-12-30 12:34:22",
+      "language": "english",
+      "category": "top"
+    },
+    {
+      "id": "10c620a4df0574a525cd460c5086d9eb",
+      "title": "Bank holidays in January 2027: Check dates, cities & full list of closures",
+      "description": "Customers planning cash withdrawals, cheque deposits and KYC work should check state-wise closures before visiting bank branches",
+      "url": "https://www.business-standard.com/finance/personal-finance/bank-holidays-in-january-2027-check-dates-cities-full-list-of-closures-126123000933_1.html",
+      "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/default/1261230/full-126123000933.jpg",
+      "source_icon": "https://i.newsdata.io/business-standard.png",
+      "source": "Business Standard",
+      "published_at": "2026-12-30 12:33:25",
+      "language": "english",
+      "category": "business"
+    },
+    {
+      "id": "e2c3b6cc12a282c87c12e8807cd589c5",
+      "title": "iPhone 18 Pro, iPhone Duo Get Up To Rs 35,000 Discount This New Year: How To Avail The Offer",
+      "description": "Vijay Sales Apple Days Sale offers up to Rs 37,410 off on iPhone Duo and Rs 22,000 off on iPhone 18 Pro. Check prices, bank offers and sale dates.",
+      "url": "https://www.timesnownews.com/technology-science/iphone-18-pro-iphone-duo-get-up-to-rs-35000-discount-this-new-year-how-to-avail-the-offer-article-156740221",
+      "image_url": "https://images.timesnownews.com/thumb/msid-156740253,thumbsize-132512,width-1280,height-720,resizemode-75/156740253.jpg",
+      "source_icon": "https://i.newsdata.io/timesnownews.png",
+      "source": "Times Now News",
+      "published_at": "2026-12-30 12:33:00",
+      "language": "english",
+      "category": "top"
+    },
+    {
+      "id": "d6562793a4094fa3f5f2888775a25711",
+      "title": "Retail leasing dips 2% to 9.1 million sq ft in 2026; Delhi-NCR leads with 2.6 million sq ft",
+      "description": "Year-ender 2026: Retail leasing fell 2% to 9.1 million sq ft in 2026, with high streets accounting for 5.7 million sq ft and Grade A malls 3.4 million sq ft.",
+      "url": "https://www.hindustantimes.com/real-estate/retail-leasing-dips-2-to-9-1-million-sq-ft-in-2026-delhi-ncr-leads-with-2-6-million-sq-ft-101798631604145.html",
+      "image_url": "https://www.hindustantimes.com/ht-img/img/2026/12/30/1600x900/logo/real_estate_1798633680882_PgXJ_1798633681056_ZpSa_89dccfb3-6ba4-4120-947e-aa00a24028ad_9G8T.jpg",
+      "source_icon": "https://i.newsdata.io/hindustantimes.png",
+      "source": "Hindustan Times",
+      "published_at": "2026-12-30 12:32:57",
+      "language": "english",
+      "category": "business"
+    },
     {
       "id": "910de1d0d90d37918ba28aed7ff78ea8",
       "title": "Opinion: Honouring Baba Saheb's legacy through social empowerment",
@@ -482,18 +602,6 @@
       "published_at": "2026-12-29 07:12:11",
       "language": "english",
       "category": "business"
-    },
-    {
-      "id": "bccf19280911bbfe5a877ee7be75098c",
-      "title": "AAPL Stock On Track To Be Top Gainer Among Mag7 In 2026; This Analyst Thinks Siri AI Could Decide Its 2027 Performance",
-      "description": "Apple outperformed its peers in 2026, but sustaining that momentum will depend on Siri’s AI developments, analysts at Monness Crespi Hardt think.",
-      "url": "https://newsable.asianetnews.com/markets/aapl-stock-on-track-to-be-top-gainer-among-mag7-in-2026-this-analyst-thinks-siri-ai-could-decide-its-2027-performance-articleshow-d90yh1g",
-      "image_url": "https://static.asianetnews.com/images/w-1280,h-720,format-jpg,imgid-external,imgname-image-c77d35aa-5b0c-4304-8ff2-e3718f3acb49.jpg",
-      "source_icon": "https://i.newsdata.io/newsable_asianetnews.jpg",
-      "source": "Asianet Newsable",
-      "published_at": "2026-12-28 23:35:02",
-      "language": "english",
-      "category": "top"
     }
   ]
 }
